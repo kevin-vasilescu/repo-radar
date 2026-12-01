@@ -1,0 +1,9 @@
+commit,author,timestamp,parents,is_fix,path,added,deleted
+c1,alice,2025-06-30T10:00:00Z,1,0,a.py,10,2
+c1,alice,2025-06-30T10:00:00Z,1,0,b.py,5,0
+c2,bob,2025-04-01T09:00:00Z,1,1,a.py,4,4
+c3,alice,2025-01-01T12:00:00Z,1,0,a.py,20,0
+c3,alice,2025-01-01T12:00:00Z,1,0,b.py,10,0
+c3,alice,2025-01-01T12:00:00Z,1,0,c.py,30,0
+c4,bob,2024-07-05T08:00:00Z,1,1,c.py,40,10
+c5,alice,2024-06-30T08:00:00Z,1,0,a.py,100,0
